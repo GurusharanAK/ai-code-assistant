@@ -1,5 +1,5 @@
-import os
-import argparse
+import os, argparse
+
 from dotenv import load_dotenv
 from google import genai
 
